@@ -1,0 +1,29 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: content-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+button{
+    padding: 10px;
+    background-color: plum;
+}
+button:hover{
+    animation: bgcol 10s ease-in-out 1;
+}
+@keyframes bgcol {
+    0%{
+        background-color: violet;
+    }
+    50%{
+        background-color: purple;
+    }
+    100%{
+        background-color: blueviolet;
+    }
+}

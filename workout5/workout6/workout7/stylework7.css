@@ -1,0 +1,30 @@
+.outer{
+    border: 2px solid black;
+    height: 1500px;
+    width: 100vh;
+}
+.box{
+    height: 150px;
+    width: 100px;
+    border:  2px dashed black ;
+}
+.static{
+    position: static;
+    background-color: red;
+}
+.relative{
+    position: relative;
+    background-color: aqua;
+}
+.sticky{
+    position: sticky;
+    background-color: aquamarine;
+}
+.absolute{
+    position: absolute;
+    background-color: purple;
+}
+.fixed{
+    position: fixed;
+    background-color: blueviolet;
+}

@@ -1,0 +1,31 @@
+.outer{
+    border: 2px solid black;
+    justify-content: center;
+    height: 65vh;
+    width: 40vh;
+    background-color: yellow;
+    margin: auto;
+    border-radius: 5%;
+}
+.box{
+    border:1px solid black;
+    box-sizing: border-box;
+    height: 75px;
+    background-color: white;
+   
+}
+h3{
+    text-align: center;
+}
+.box:hover{
+    background-color: aqua;
+    color: blueviolet;
+}
+span{
+    color: blueviolet;
+}
+.five{
+    border-radius:  0 0 10px 10px;
+    border:  1px 1px  2px 2px solid black;
+}
+

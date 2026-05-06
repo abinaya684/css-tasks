@@ -1,0 +1,8 @@
+h1::first-letter{
+    color: blue;
+
+}
+p::first-line{
+    color: blueviolet;
+    font-size: 20px;
+}

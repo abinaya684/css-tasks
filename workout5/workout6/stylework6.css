@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: content-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    background-color: black;
+}
+div{
+    height: 20vh;
+    width: 20vh;
+    border: 3px solid aquamarine;
+    animation: move 5s ease-in infinite forwards;
+}
+@keyframes move{
+    25%{
+        transform: translateX(30vh);
+    }
+    50%{
+        transform: translateX(60vh);
+    }
+    75%{
+         transform: translateX(90vh);
+    }
+    100%{
+        transform: translate(200vh);
+    }
+}
